@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', Arial, sans-serif; }
+.serif { font-family: 'Playfair Display', Georgia, serif; }
+.hero { background-image: linear-gradient(90deg, rgba(20,20,18,.82) 0%, rgba(20,20,18,.5) 49%, rgba(20,20,18,.08) 100%), url('../images/kitchen-island.png'); }
+.eyebrow { margin-bottom: 1.25rem; color: #b79a36; font-size: .75rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.project-photo { transform: scale(1.16); transform-origin: center top; } .hero { background-size: auto 116%; background-position: center top; }

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+netlify-deploy.zip
+.netlify/
+.netlify-cli-config/
+.appdata/
+.env
+.env.*
+!.env.example
+/images/
+/excel-kitchens-logo-reference.png
