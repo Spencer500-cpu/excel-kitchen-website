@@ -13,9 +13,10 @@ const services = [
   { number: '05', title: 'TV wall units', description: 'Custom media walls combining entertainment, display and practical storage.' },
 ];
 
+
 const createImages = (folder, count = 5, title = 'Project') =>
   Array.from({ length: count }, (_, index) => ({
-    src: `${folder}/img${index + 1}.png`,
+    src: `${folder}/${index + 1}.jpeg`,
     alt: `${title} — photograph ${index + 1}`,
   }));
 
