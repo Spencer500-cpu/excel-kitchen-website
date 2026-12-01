@@ -1,3 +1,4 @@
+
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './style.css';
@@ -12,7 +13,6 @@ const services = [
   { number: '04', title: 'Dropped ceilings & interiors', description: 'Carefully detailed ceiling features and interior finishes that transform a room.' },
   { number: '05', title: 'TV wall units', description: 'Custom media walls combining entertainment, display and practical storage.' },
 ];
-
 
 const createImages = (folder, count = 5, title = 'Project') =>
   Array.from({ length: count }, (_, index) => ({
@@ -124,7 +124,6 @@ function Header() {
   );
 }
 
-
 function Hero() {
   return (
     <section id="home" className="hero">
@@ -145,8 +144,12 @@ function Hero() {
         <p>Thoughtful kitchens and cabinetry, designed around the way you live. From the first sketch to the finishing details, we make every space count.</p>
 
         <div className="hero-actions">
-          <a href={catalog} target="_blank" rel="noopener noreferrer" className="button-primary">Let's talk about your space <span aria-hidden="true">↗</span></a>
-          <a href="#work" className="button-text">Explore our work <span aria-hidden="true">↓</span></a>
+          <a href={catalog} target="_blank" rel="noopener noreferrer" className="button-primary">
+            Let's talk about your space <span aria-hidden="true">↗</span>
+          </a>
+          <a href="#work" className="button-text">
+            Explore our work <span aria-hidden="true">↓</span>
+          </a>
         </div>
 
         <div className="hero-bottom-note">
@@ -356,7 +359,7 @@ function Studio() {
     <section id="studio" className="studio-section section-padding">
       <div className="page-container studio-grid">
         <div className="studio-image-wrap">
-          <img src="/images/kitchen-island.png" alt="Excel Kitchens fitted kitchen with island and integrated cabinetry" loading="lazy" decoding="async" className="studio-image" />
+          <img src="/images/kitchen-island.webp" alt="Excel Kitchens fitted kitchen with island and integrated cabinetry" loading="lazy" decoding="async" className="studio-image" />
           <span className="studio-image-label">EXCEL KITCHENS / CRAFT & DETAIL</span>
         </div>
         <div className="studio-content">

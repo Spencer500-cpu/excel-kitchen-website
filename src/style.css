@@ -131,50 +131,44 @@ button:focus-visible, a:focus-visible {
 .mobile-nav { display: none; }
 
 /* HERO */
+
 .hero {
-  position: relative; isolation: isolate;
-  min-height: min(780px, calc(100svh - var(--header-height)));
-  display: flex; align-items: center; overflow: hidden; color: white;
-  background-color: #28352d;
-  background-image: url('/images/kitchen-island.png');
-  background-position: center 52%; background-size: cover; background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
 }
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(0.55);
+}
+
 .hero-overlay {
-  position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(90deg, rgba(13, 23, 18, .88) 0%, rgba(13, 23, 18, .63) 46%, rgba(13, 23, 18, .18) 100%),
-    linear-gradient(0deg, rgba(13, 23, 18, .35), transparent 45%);
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(12, 25, 19, 0.90),
+    rgba(12, 25, 19, 0.65)
+  );
 }
-.hero-content { position: relative; padding-top: 95px; padding-bottom: 100px; }
-.hero-eyebrow {
-  display: flex; align-items: center; gap: 13px; margin-bottom: 27px;
-  color: #e2c99c; font-size: 10px; font-weight: 600; letter-spacing: .2em;
+
+.hero-content {
+  position: relative;
+  z-index: 1;
 }
-.hero-eyebrow span { width: 34px; height: 1px; background: var(--gold); }
-.hero h1 {
-  max-width: 850px; margin: 0; font-size: clamp(52px, 7.5vw, 94px);
-  font-weight: 400; line-height: .99; letter-spacing: -.055em;
-}
-.hero h1 em { color: #d9b77e; font-weight: 400; }
-.hero-content > p {
-  max-width: 510px; margin: 30px 0 0; color: rgba(255, 255, 255, .83);
-  font-size: clamp(14px, 1.4vw, 17px); line-height: 1.9;
-}
-.hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 28px; margin-top: 36px; }
-.button-primary {
-  min-height: 52px; display: inline-flex; align-items: center; justify-content: center;
-  gap: 17px; padding: 0 26px; border-radius: 99px; background: var(--gold);
-  color: var(--ink); font-size: 12px; font-weight: 700;
-  transition: background 200ms ease, transform 200ms ease;
-}
-.button-primary:hover { background: white; transform: translateY(-2px); }
-.button-primary:active, .nav-cta:active { transform: scale(.97); }
-.button-text { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: rgba(255, 255, 255, .9); font-size: 12px; }
-.button-text span { transition: transform 200ms ease; }
-.button-text:hover span { transform: translateY(3px); }
-.hero-bottom-note {
-  position: absolute; right: 0; bottom: 35px; display: flex; gap: 20px;
-  color: rgba(255, 255, 255, .55); font-size: 9px; letter-spacing: .16em;
-}
+
+
 
 /* SERVICES */
 .services-section { background: var(--paper); }
