@@ -124,19 +124,35 @@ function Header() {
   );
 }
 
+
 function Hero() {
   return (
     <section id="home" className="hero">
+      <div className="hero-image">
+        <img
+          src="/images/hero-kitchen.jpeg"
+          alt="Excel Kitchens contemporary fitted kitchen"
+        />
+      </div>
+
       <div className="hero-overlay" />
+
       <div className="hero-content page-container">
         <div className="hero-eyebrow"><span />INTERIOR DESIGN & FITTED FURNITURE</div>
+
         <h1>Spaces that feel<br /><em>made for you.</em></h1>
+
         <p>Thoughtful kitchens and cabinetry, designed around the way you live. From the first sketch to the finishing details, we make every space count.</p>
+
         <div className="hero-actions">
           <a href={catalog} target="_blank" rel="noopener noreferrer" className="button-primary">Let's talk about your space <span aria-hidden="true">↗</span></a>
           <a href="#work" className="button-text">Explore our work <span aria-hidden="true">↓</span></a>
         </div>
-        <div className="hero-bottom-note"><span>DESIGNED WITH PURPOSE.</span><span>MADE WITH CARE.</span></div>
+
+        <div className="hero-bottom-note">
+          <span>DESIGNED WITH PURPOSE.</span>
+          <span>MADE WITH CARE.</span>
+        </div>
       </div>
     </section>
   );
