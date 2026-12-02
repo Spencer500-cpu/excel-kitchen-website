@@ -374,33 +374,52 @@ function Studio() {
   );
 }
 
+
 function Contact() {
   return (
-    <>
-      <section className="contact-section">
-        <div className="page-container">
-          <p className="eyebrow">Start with a conversation</p>
-          <h2>Let's make your space<br /><em>work beautifully.</em></h2>
-          <p>Have an idea in mind? We'd love to hear about it.</p>
-          <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="button-primary contact-button">Discuss your project <span aria-hidden="true">↗</span></a>
+    <section className="contact-section">
+      <div className="page-container">
+        <p className="eyebrow">Start with a conversation</p>
+
+        <h2>
+          Let's make your space
+          <br />
+          <em>work beautifully.</em>
+        </h2>
+
+        <p>
+          Have an idea in mind? We'd love to hear about it.
+          Let's discuss how we can bring your vision to life.
+        </p>
+
+        <div className="contact-actions">
+          <a
+            href={whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="contact-action contact-action-primary"
+          >
+            Discuss your project <span aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href="mailto:info@excelkitchens.co.zw"
+            className="contact-action contact-action-secondary"
+          >
+            Send us an email <span aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href={catalog}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="contact-action contact-action-outline"
+          >
+            View our catalogue <span aria-hidden="true">↗</span>
+          </a>
         </div>
-      </section>
-      <footer id="contact" className="site-footer">
-        <div className="page-container footer-grid">
-          <div><Brand footer /><p className="footer-description">Interior design and fitted furniture, thoughtfully made for your home.</p></div>
-          <div className="footer-contact">
-            <p className="eyebrow">Let's talk</p><h3>Have a project in mind?</h3>
-            <p>Tell us what you have in mind and we'll help you plan the next step.</p>
-            <div className="footer-links">
-              <a href={whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp: +263 78 353 6565 ↗</a>
-              <a href="mailto:extencia.ray@gmail.com">extencia.ray@gmail.com</a>
-              <a href={catalog} target="_blank" rel="noopener noreferrer">Browse our WhatsApp catalogue ↗</a>
-            </div>
-          </div>
-        </div>
-        <div className="footer-bottom"><div className="page-container"><span>© {new Date().getFullYear()} Excel Kitchens (Pvt) Ltd</span><span>Creativity meets experience</span></div></div>
-      </footer>
-    </>
+      </div>
+    </section>
   );
 }
 

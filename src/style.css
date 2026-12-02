@@ -1820,172 +1820,69 @@ a:focus-visible {
 }
 
 /* =========================================
-   TYPOGRAPHY & READABILITY REFINEMENTS
+   PREMIUM CONTACT ACTIONS
 ========================================= */
 
-/* Improve general text readability */
-body {
-  font-size: 15px;
-  line-height: 1.7;
+.contact-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 35px;
 }
 
-/* Section headings */
-.section-title {
-  line-height: 1.12;
-  letter-spacing: -0.04em;
-}
-
-/* Hero text */
-.hero-content > p {
-  font-size: 16px;
-  line-height: 1.85;
-  max-width: 590px;
-}
-
-/* Service descriptions */
-.service-card p {
-  font-size: 13px;
-  line-height: 1.85;
-}
-
-/* Section descriptions */
-.section-description {
-  font-size: 15px;
-  line-height: 1.85;
-}
-
-/* Studio text */
-.studio-content > p:not(.eyebrow) {
-  font-size: 14px;
-  line-height: 1.9;
-}
-
-/* Footer readability */
-.footer-description,
-.footer-contact > p:not(.eyebrow) {
-  font-size: 13px;
-  line-height: 1.85;
-}
-
-/* Consistent heading rendering */
-.service-card h3,
-.project-title,
-.footer-contact h3 {
-  text-wrap: balance;
-}
-
-/* =========================================
-   CONTACT ENQUIRY — BUTTON IMPROVEMENTS
-========================================= */
-
-.contact-section a {
+.contact-action {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 48px;
-  min-width: 250px;
-  margin-top: 14px;
-  padding: 13px 24px;
-  border: 1px solid var(--ink);
+  gap: 12px;
+  min-height: 50px;
+  padding: 14px 25px;
+  border: 1px solid var(--gold);
   border-radius: 50px;
-  background: var(--ink);
-  color: var(--paper);
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
   transition: all 250ms ease;
 }
 
-/* Email button */
-.contact-section a[href^="mailto:"] {
-  background: transparent;
-  color: var(--ink);
-  border-color: var(--ink);
-}
-
-/* Hover effects */
-.contact-section a:hover {
+.contact-action-primary {
   background: var(--gold);
-  border-color: var(--gold);
   color: var(--ink);
-  transform: translateY(-2px);
 }
 
-/* Mobile button sizing */
+.contact-action-secondary {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--paper);
+}
+
+.contact-action-outline {
+  background: transparent;
+  color: white;
+  border-color: var(--gold);
+}
+
+.contact-action:hover {
+  background: white;
+  border-color: white;
+  color: var(--ink);
+  transform: translateY(-3px);
+}
+
+.contact-action:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
+}
+
 @media (max-width: 700px) {
-  .contact-section a {
+  .contact-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .contact-action {
     width: min(100%, 340px);
-    min-width: 0;
-  }
-}
-
-/* =========================================
-   PREMIUM TYPOGRAPHY REFINEMENT
-========================================= */
-
-body {
-  font-family: 'Ubuntu', sans-serif;
-  font-size: 15px;
-  line-height: 1.75;
-  letter-spacing: 0.005em;
-}
-
-h1, h2, h3,
-.section-title,
-.project-title {
-  font-family: Georgia, 'Times New Roman', serif;
-  font-weight: 400;
-  text-wrap: balance;
-}
-
-.hero h1 {
-  font-size: clamp(50px, 6.5vw, 88px);
-  line-height: 1.08;
-  letter-spacing: -0.045em;
-}
-
-.section-title {
-  font-size: clamp(38px, 5vw, 66px);
-  line-height: 1.12;
-}
-
-.eyebrow,
-.hero-eyebrow {
-  font-family: 'Ubuntu', sans-serif;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.2em;
-}
-
-.contact-section h2 {
-  font-size: clamp(42px, 6vw, 72px);
-  line-height: 1.12;
-  letter-spacing: -0.04em;
-}
-
-.contact-section .page-container > p:not(.eyebrow) {
-  max-width: 620px;
-  font-size: 15px;
-  line-height: 1.85;
-}
-
-.contact-section a {
-  font-family: 'Ubuntu', sans-serif;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-}
-
-@media (max-width: 700px) {
-  .hero h1 {
-    font-size: clamp(44px, 10vw, 64px);
-  }
-
-  .section-title {
-    font-size: clamp(36px, 9vw, 48px);
-  }
-
-  .contact-section h2 {
-    font-size: clamp(38px, 9vw, 52px);
   }
 }
