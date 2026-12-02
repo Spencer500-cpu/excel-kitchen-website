@@ -1873,3 +1873,48 @@ body {
 .footer-contact h3 {
   text-wrap: balance;
 }
+
+/* =========================================
+   CONTACT ENQUIRY — BUTTON IMPROVEMENTS
+========================================= */
+
+.contact-section a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  min-width: 250px;
+  margin-top: 14px;
+  padding: 13px 24px;
+  border: 1px solid var(--ink);
+  border-radius: 50px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 250ms ease;
+}
+
+/* Email button */
+.contact-section a[href^="mailto:"] {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+/* Hover effects */
+.contact-section a:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--ink);
+  transform: translateY(-2px);
+}
+
+/* Mobile button sizing */
+@media (max-width: 700px) {
+  .contact-section a {
+    width: min(100%, 340px);
+    min-width: 0;
+  }
+}
