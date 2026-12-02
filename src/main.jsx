@@ -403,7 +403,7 @@ function Contact() {
           </a>
 
           <a
-            href="mailto:info@excelkitchens.co.zw"
+            href="mailto:extencias.ray@gmail.com"
             className="contact-action contact-action-secondary"
           >
             Send us an email <span aria-hidden="true">↗</span>
