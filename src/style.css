@@ -1818,3 +1818,58 @@ a:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 4px;
 }
+
+/* =========================================
+   TYPOGRAPHY & READABILITY REFINEMENTS
+========================================= */
+
+/* Improve general text readability */
+body {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Section headings */
+.section-title {
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+}
+
+/* Hero text */
+.hero-content > p {
+  font-size: 16px;
+  line-height: 1.85;
+  max-width: 590px;
+}
+
+/* Service descriptions */
+.service-card p {
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* Section descriptions */
+.section-description {
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+/* Studio text */
+.studio-content > p:not(.eyebrow) {
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Footer readability */
+.footer-description,
+.footer-contact > p:not(.eyebrow) {
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* Consistent heading rendering */
+.service-card h3,
+.project-title,
+.footer-contact h3 {
+  text-wrap: balance;
+}
