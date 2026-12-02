@@ -1763,3 +1763,58 @@ a:focus-visible {
     height: 32px;
   }
 }
+
+/* =========================================
+   ACTION LINKS — BUTTON DESIGN
+========================================= */
+
+.button-primary,
+.button-text,
+.nav-cta,
+.studio-link,
+.work-footer a,
+.viewer-enquiry {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 11px 22px;
+  border: 1px solid var(--ink);
+  border-radius: 50px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* Hover effect */
+.button-primary:hover,
+.button-text:hover,
+.nav-cta:hover,
+.studio-link:hover,
+.work-footer a:hover,
+.viewer-enquiry:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--ink);
+  transform: translateY(-2px);
+}
+
+/* Keyboard accessibility */
+.button-primary:focus-visible,
+.button-text:focus-visible,
+.nav-cta:focus-visible,
+.studio-link:focus-visible,
+.work-footer a:focus-visible,
+.viewer-enquiry:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
