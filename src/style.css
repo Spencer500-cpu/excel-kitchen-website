@@ -130,47 +130,44 @@ button:focus-visible, a:focus-visible {
 .menu-toggle.active span:last-child { transform: translateY(-3.75px) rotate(-45deg); }
 .mobile-nav { display: none; }
 
+/* HERO */
 
-/* Improve hero section height and visibility */
 .hero {
-  min-height: 650px;
-  height: auto;
-  padding: 100px 0 80px;
-  display: flex;
-  align-items: center;
-  background-size: cover;
-  background-position: center;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(0.55);
 }
 
 .hero-overlay {
-  background: rgba(5, 18, 13, 0.45);
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(12, 25, 19, 0.90),
+    rgba(12, 25, 19, 0.65)
+  );
 }
 
 .hero-content {
   position: relative;
-  z-index: 2;
-  width: 100%;
+  z-index: 1;
 }
 
-.hero h1 {
-  font-size: clamp(42px, 6vw, 68px);
-  line-height: 1.1;
-  color: #fff;
-}
-
-.hero p {
-  color: #f1f1f1;
-  font-size: 17px;
-  line-height: 1.7;
-}
-
-/* Keep the hero comfortable on mobile */
-@media (max-width: 768px) {
-  .hero {
-    min-height: 550px;
-    padding: 80px 0 60px;
-  }
-}
 
 
 /* SERVICES */
